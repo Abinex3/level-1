@@ -2,7 +2,7 @@ import logo from './logo.svg';
 import './App.css';
 
 function App() {
-  const name = 'abhi';
+  const name = 'abhinesh';
   const greetings = 'welcome'
 
   const name1 = [
